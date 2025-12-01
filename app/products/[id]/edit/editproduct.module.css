@@ -1,0 +1,86 @@
+.page {
+  min-height: 100vh;
+  background: #ffffff; /* ✅ white background */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 50vh;
+  color: #374151; /* darker gray for loading */
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  padding: 2rem;
+  max-width: 640px;
+  width: 100%;
+}
+
+.title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #111827; /* darkest gray */
+  margin-bottom: 1rem;
+}
+
+.form {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.form input,
+.form textarea {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 1rem;
+  background-color: #ffffff;
+  color: #1f2937; /* ✅ darker text inside inputs */
+}
+
+.error {
+  color: #b91c1c; /* darker red for error */
+  margin-top: 0.5rem;
+  font-weight: 500;
+}
+
+.actions {
+  margin-top: 1rem;
+}
+
+/* Buttons */
+.btn {
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  text-decoration: none;
+  color: #fff;
+  display: inline-block;
+}
+
+.btnGreen {
+  background: #16a34a;
+}
+.btnGreen:hover {
+  background: #15803d;
+}
+
+.btnGray {
+  background: #6b7280;
+}
+.btnGray:hover {
+  background: #4b5563;
+}

@@ -1,0 +1,75 @@
+/* Center everything */
+.center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: #f3f4f6; /* light gray */
+}
+
+/* Card style */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 2rem;
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+}
+
+/* Headings */
+.card h1 {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+  color: #111827; /* darkest gray */
+}
+
+.card p {
+  margin: 0.5rem 0 1.5rem;
+  color: #1f2937; /* darker text for paragraphs */
+}
+
+/* Muted text */
+.muted {
+  color: #374151; /* medium-dark gray instead of light */
+  margin-bottom: 1.5rem;
+}
+
+/* Actions row */
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+/* Buttons */
+.btn {
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-weight: 500;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  color: #fff;
+}
+
+/* Button colors */
+.btn-blue { background: #2563eb; }
+.btn-blue:hover { background: #1d4ed8; }
+
+.btn-green { background: #16a34a; }
+.btn-green:hover { background: #15803d; }
+
+.btn-indigo { background: #4f46e5; }
+.btn-indigo:hover { background: #4338ca; }
+
+.btn-red { background: #dc2626; }
+.btn-red:hover { background: #b91c1c; }
+
+/* Loading text */
+.loading {
+  font-size: 1.2rem;
+  color: #374151; /* darker gray for loading */
+}

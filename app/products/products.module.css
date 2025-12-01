@@ -1,0 +1,105 @@
+/* Full page background */
+.page {
+  min-height: 100vh;
+  background: #ffffff; /* ✅ white background */
+  padding: 2rem;
+}
+
+.center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 50vh;
+  color: #374151; /* darker gray for loading text */
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #111827; /* darkest gray for heading */
+  margin-bottom: 1rem;
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.card h2 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #111827; /* dark product name */
+}
+
+/* ✅ Darker product details */
+.detail {
+  color: #1f2937; /* darker text for brand, category, actives, notes */
+  margin: 0.4rem 0;
+  font-size: 1rem;
+}
+
+.cardActions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+/* Buttons */
+.btn {
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  text-decoration: none;
+  color: #fff;
+}
+
+.btnGray {
+  background: #6b7280;
+}
+.btnGray:hover {
+  background: #4b5563;
+}
+
+.btnGreen {
+  background: #16a34a;
+}
+.btnGreen:hover {
+  background: #15803d;
+}
+
+.btnBlue {
+  background: #2563eb;
+}
+.btnBlue:hover {
+  background: #1d4ed8;
+}
+
+.btnIndigo {
+  background: #4f46e5;
+}
+.btnIndigo:hover {
+  background: #4338ca;
+}

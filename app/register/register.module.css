@@ -1,0 +1,93 @@
+.center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: #f3f4f6;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 2rem;
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+}
+
+.card h1 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #111827; /* dark heading */
+}
+
+.success {
+  color: #16a34a; /* green success */
+  margin-bottom: 1rem;
+}
+
+.error {
+  color: #dc2626; /* red error */
+  margin-bottom: 1rem;
+}
+
+.form {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.formGroup {
+  text-align: left;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-weight: 500;
+  color: #1f2937; /* dark label */
+}
+
+.formGroup input {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 1rem;
+  background-color: #ffffff; /* white background */
+  color: #111827; /* dark text */
+}
+
+.btn {
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  color: #fff;
+}
+
+.btnGreen {
+  background: #16a34a;
+}
+.btnGreen:hover {
+  background: #15803d;
+}
+
+.altText {
+  color: #374151; /* dark gray text */
+  font-size: 0.95rem;
+  margin-top: 1rem;
+}
+
+.link {
+  color: #2563eb; /* blue link */
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+.link:hover {
+  color: #1d4ed8; /* darker blue on hover */
+}
